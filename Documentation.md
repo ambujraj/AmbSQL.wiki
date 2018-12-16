@@ -14,7 +14,7 @@
 * To Update the values of column<br>
 `updatevalue(<table_name> , <assignment> , <condition>)`
 * To truncate the Table<br>
-deleteTable(<table_name>)
+`deleteTable(<table_name>)`
 * To delete row(s) from Table<br>
 `deleteTable(<table_name> , <condition>)(e.g- deletetable(ab,name==jack))`
 * To drop the Table<br>
