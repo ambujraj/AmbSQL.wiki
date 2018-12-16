@@ -10,9 +10,9 @@
 * To show the Table values<br>
 `showValues(<table_name>)`
 * To Update all values of column<br>
-`updatevalue(<table_name> , <assignment>)`
+`updateValue(<table_name> , <assignment>)`
 * To Update the values of column<br>
-`updatevalue(<table_name> , <assignment> , <condition>)`
+`updateValue(<table_name> , <assignment> , <condition>)(e.g- updateTable(ab, name=jack, age=23))`
 * To truncate the Table<br>
 `deleteTable(<table_name>)`
 * To delete row(s) from Table<br>
