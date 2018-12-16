@@ -1,4 +1,3 @@
-# Documentation
 ![AmbSQL](https://user-images.githubusercontent.com/29935993/49930745-3da82700-feeb-11e8-8ac9-cb9e605efb6f.PNG)
 * To login to Database<br>
 `connect`<br>
