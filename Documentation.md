@@ -2,29 +2,29 @@
 * To login to Database<br>
 `connect`<br>
 * To create new Table<br>
-`createTable(<table-name>, <column1-name> , <column2-name>, ....)`
+`createtable(<table-name>, <column1-name> , <column2-name>, ....)`
 * To enter the values in Table<br>
-`insertValues(<table_name>, <column1-value> , <column2-value>, ...)`
+`insertvalues(<table_name>, <column1-value> , <column2-value>, ...)`
 * To show the Table schema<br>
-`showTable(<table_name>)`<br>
+`showtable(<table_name>)`<br>
 * To show the Table values<br>
-`showValues(<table_name>)`
+`showvalues(<table_name>)`
 * To Update all values of column<br>
-`updateValue(<table_name> , <assignment>)`
+`updatevalue(<table_name> , <assignment>)`
 * To Update the values of column<br>
-`updateValue(<table_name> , <assignment> , <condition>)(e.g- updateTable(ab, name=jack, age=23))`
+`updatevalue(<table_name> , <assignment> , <condition>)(e.g- updateTable(ab, name=jack, age=23))`
 * To truncate the Table<br>
-`deleteTable(<table_name>)`
+`deletetable(<table_name>)`
 * To delete row(s) from Table<br>
-`deleteTable(<table_name> , <condition>)(e.g- deletetable(ab,name==jack))`
+`deletetable(<table_name> , <condition>)(e.g- deletetable(ab,name==jack))`
 * To drop the Table<br>
-`dropTable(<table_name>)`
+`droptable(<table_name>)`
 * To rename Table Name<br>
-`alterTable(<old-table_name> , <new-table_name>)`
+`altertable(<old-table_name> , <new-table_name>)`
 * To create new User<br>
-`createUser(<user_name> , <password>)`
+`createuser(<user_name> , <password>)`
 * To delete a User<br>
-`deleteUser(<user_name>)`
+`deleteuser(<user_name>)`
 * To Logout<br>
 `logout()`
 * To clear the Screen<br>
