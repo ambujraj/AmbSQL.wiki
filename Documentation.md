@@ -1,4 +1,5 @@
 ![ambsql](https://user-images.githubusercontent.com/29935993/50136208-05269580-02bd-11e9-903b-83f337024a71.PNG)
+## For AmbSQL Command Line Interface
 * To login to Database<br>
 `connect`<br>
 * To create new Table<br>
